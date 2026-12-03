@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kartly – Online Shopping</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="topbar"><a class="logo" href="#">kart<span>ly</span></a><div class="deliver">Deliver to<br><strong id="deliverTo">Your address</strong></div>
+<form class="search" id="searchForm"><select id="catSelect"><option value="all">All</option></select><input id="searchInput" type="search" placeholder="Search Kartly"><button>Search</button></form>
+<div class="account-actions"><button id="accountBtn">Sign in</button><button id="ordersBtn">My orders</button><button id="adminBtn" hidden>Admin</button></div><button class="cart-btn" id="openCart">Cart <span id="cartCount">0</span></button></header>
+<nav class="subnav" id="subnav"></nav><section class="hero"><h1>Big savings on everyday essentials</h1><p>Shop smart. Your orders, saved to your account.</p></section>
+<main class="container"><div class="toolbar"><span id="resultInfo"></span><label>Sort by <select id="sortSelect"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="rating">Customer rating</option></select></label></div><div class="grid" id="productGrid"></div></main>
+<section class="panel" id="accountPanel" hidden><div class="panel-head"><h2 id="accountTitle">Your account</h2><button data-close="accountPanel">✕</button></div><div id="accountContent"></div></section>
+<section class="panel" id="ordersPanel" hidden><div class="panel-head"><h2>My orders</h2><button data-close="ordersPanel">✕</button></div><div id="ordersContent"></div></section>
+<section class="panel wide" id="adminPanel" hidden><div class="panel-head"><h2>Admin · Product management</h2><button data-close="adminPanel">✕</button></div>
+<form id="productForm" class="product-form"><input name="name" placeholder="Product name" required><input name="category" placeholder="Category" required><input name="price" type="number" min="1" placeholder="Price ₹" required><input name="mrp" type="number" min="1" placeholder="MRP ₹" required><input name="image" type="url" placeholder="Product image URL" required><button class="btn">Add product</button></form><div id="adminProducts"></div></section>
+<aside class="drawer" id="cartDrawer"><div class="drawer-head"><h2>Shopping Cart</h2><button id="closeCart">✕</button></div><div class="drawer-body" id="cartItems"></div><div class="drawer-foot"><div class="subtotal">Subtotal: <strong id="cartTotal">₹0</strong></div><button class="btn buy" id="checkoutBtn">Checkout</button></div></aside>
+<div class="overlay" id="overlay"></div><div class="toast" id="toast"></div><script src="script.js"></script></body></html>
